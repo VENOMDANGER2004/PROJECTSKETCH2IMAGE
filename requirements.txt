@@ -1,0 +1,14 @@
+# Sketch2Image – Sketch-Guided Image Generation
+# Install with: pip install -r requirements.txt
+#
+# Needs an NVIDIA GPU (for example a Google Colab T4) and a CUDA build of PyTorch.
+
+torch
+diffusers
+transformers
+accelerate
+opencv-python
+Pillow
+numpy
+ipywidgets
+ipython
